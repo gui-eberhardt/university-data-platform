@@ -1,0 +1,6 @@
+course_id,course_code,title,credits,department_id
+1,CS400,BSc in Computer Science,240,1
+2,DA400,BSc in Data Analytics,240,1
+3,BUS400,BA in Business,240,2
+4,ACC400,BA in Accounting,240,2
+5,DM400,BA in Digital Marketing,240,3

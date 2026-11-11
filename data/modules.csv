@@ -1,0 +1,16 @@
+module_id,module_code,title,course_id
+1,CS-PROG1,Programming Fundamentals,1
+2,CS-DB1,Database Systems,1
+3,CS-STAT1,Statistics,1
+4,DA-STAT1,Statistics,2
+5,DA-DB1,Database Systems,2
+6,DA-VIS1,Data Visualisation,2
+7,BUS-MGT1,Principles of Management,3
+8,BUS-STAT1,Statistics,3
+9,BUS-ETH1,Business Ethics,3
+10,ACC-FIN1,Financial Accounting,4
+11,ACC-STAT1,Statistics,4
+12,ACC-ETH1,Business Ethics,4
+13,DM-STR1,Digital Marketing Strategy,5
+14,DM-VIS1,Data Visualisation,5
+15,DM-ETH1,Business Ethics,5

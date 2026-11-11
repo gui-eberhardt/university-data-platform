@@ -1,0 +1,4 @@
+course_id,prerequisite_course_id,min_grade
+2,1,50.00
+4,3,40.00
+5,3,40.00

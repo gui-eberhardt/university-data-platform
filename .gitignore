@@ -1,0 +1,10 @@
+# Editor / sistema
+.vscode/
+Thumbs.db
+
+# Arquivos temporários do Word/Excel
+~$*
+
+# Relatório com dados pessoais (número de estudante)
+report/*.docx
+report/*.pdf
