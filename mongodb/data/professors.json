@@ -1,0 +1,370 @@
+[
+  {
+    "_id": 1,
+    "first_name": "Patrick",
+    "last_name": "OBrien",
+    "email": "patrick.obrien@college.example.ie",
+    "department": {
+      "department_id": 1,
+      "name": "School of Computing",
+      "building": "Tech Building"
+    },
+    "groups": [
+      {
+        "group_id": 1,
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Fri 09:00-11:00",
+        "location": "Lab 2"
+      },
+      {
+        "group_id": 4,
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Tue 09:00-11:00",
+        "location": "Lab 1"
+      },
+      {
+        "group_id": 11,
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Fri 14:00-16:00",
+        "location": "Room A102"
+      },
+      {
+        "group_id": 18,
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Wed 14:00-16:00",
+        "location": "Room A101"
+      },
+      {
+        "group_id": 21,
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Fri 11:00-13:00",
+        "location": "Lab 2"
+      },
+      {
+        "group_id": 24,
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Tue 11:00-13:00",
+        "location": "Lab 1"
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "first_name": "Helen",
+    "last_name": "Murray",
+    "email": "helen.murray@college.example.ie",
+    "department": {
+      "department_id": 1,
+      "name": "School of Computing",
+      "building": "Tech Building"
+    },
+    "groups": [
+      {
+        "group_id": 2,
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Thu 11:00-13:00",
+        "location": "Room A101"
+      },
+      {
+        "group_id": 12,
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Thu 09:00-11:00",
+        "location": "Lab 1"
+      },
+      {
+        "group_id": 19,
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Tue 09:00-11:00",
+        "location": "Room A102"
+      },
+      {
+        "group_id": 22,
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Thu 14:00-16:00",
+        "location": "Room A101"
+      },
+      {
+        "group_id": 25,
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Mon 14:00-16:00",
+        "location": "Lab 2"
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "first_name": "Rajesh",
+    "last_name": "Nair",
+    "email": "rajesh.nair@college.example.ie",
+    "department": {
+      "department_id": 1,
+      "name": "School of Computing",
+      "building": "Tech Building"
+    },
+    "groups": [
+      {
+        "group_id": 3,
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Wed 14:00-16:00",
+        "location": "Room A102"
+      },
+      {
+        "group_id": 13,
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Wed 11:00-13:00",
+        "location": "Lab 2"
+      },
+      {
+        "group_id": 20,
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Mon 11:00-13:00",
+        "location": "Lab 1"
+      },
+      {
+        "group_id": 23,
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Wed 09:00-11:00",
+        "location": "Room A102"
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "first_name": "Carla",
+    "last_name": "Mendes",
+    "email": "carla.mendes@college.example.ie",
+    "department": {
+      "department_id": 2,
+      "name": "School of Business",
+      "building": "Liffey Building"
+    },
+    "groups": [
+      {
+        "group_id": 5,
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Mon 11:00-13:00",
+        "location": "Room B102"
+      },
+      {
+        "group_id": 8,
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Wed 09:00-11:00",
+        "location": "Room B101"
+      },
+      {
+        "group_id": 14,
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Tue 14:00-16:00",
+        "location": "Room B105"
+      },
+      {
+        "group_id": 17,
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Thu 11:00-13:00",
+        "location": "Room B102"
+      },
+      {
+        "group_id": 26,
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Fri 14:00-16:00",
+        "location": "Room B105"
+      },
+      {
+        "group_id": 29,
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Tue 14:00-16:00",
+        "location": "Room B102"
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "first_name": "Thomas",
+    "last_name": "Keane",
+    "email": "thomas.keane@college.example.ie",
+    "department": {
+      "department_id": 2,
+      "name": "School of Business",
+      "building": "Liffey Building"
+    },
+    "groups": [
+      {
+        "group_id": 6,
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Fri 11:00-13:00",
+        "location": "Room B105"
+      },
+      {
+        "group_id": 9,
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Tue 11:00-13:00",
+        "location": "Room B102"
+      },
+      {
+        "group_id": 15,
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Mon 09:00-11:00",
+        "location": "Hall B1"
+      },
+      {
+        "group_id": 27,
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Thu 09:00-11:00",
+        "location": "Hall B1"
+      },
+      {
+        "group_id": 30,
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Mon 09:00-11:00",
+        "location": "Room B105"
+      }
+    ]
+  },
+  {
+    "_id": 6,
+    "first_name": "Fiona",
+    "last_name": "Doherty",
+    "email": "fiona.doherty@college.example.ie",
+    "department": {
+      "department_id": 2,
+      "name": "School of Business",
+      "building": "Liffey Building"
+    },
+    "groups": [
+      {
+        "group_id": 7,
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Thu 14:00-16:00",
+        "location": "Hall B1"
+      },
+      {
+        "group_id": 10,
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "semester": "2025-26 Semester 1",
+        "schedule": "Mon 14:00-16:00",
+        "location": "Room B105"
+      },
+      {
+        "group_id": 16,
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "semester": "2025-26 Semester 2",
+        "schedule": "Fri 09:00-11:00",
+        "location": "Room B101"
+      },
+      {
+        "group_id": 28,
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Wed 11:00-13:00",
+        "location": "Room B101"
+      }
+    ]
+  },
+  {
+    "_id": 7,
+    "first_name": "Nadia",
+    "last_name": "Farouk",
+    "email": "nadia.farouk@college.example.ie",
+    "department": {
+      "department_id": 3,
+      "name": "School of Marketing and Communications",
+      "building": "Media Block"
+    },
+    "groups": [
+      {
+        "group_id": 31,
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Fri 09:00-11:00",
+        "location": "Room C202"
+      },
+      {
+        "group_id": 33,
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Wed 14:00-16:00",
+        "location": "Studio M2"
+      }
+    ]
+  },
+  {
+    "_id": 8,
+    "first_name": "Stephen",
+    "last_name": "Lowe",
+    "email": "stephen.lowe@college.example.ie",
+    "department": {
+      "department_id": 3,
+      "name": "School of Marketing and Communications",
+      "building": "Media Block"
+    },
+    "groups": [
+      {
+        "group_id": 32,
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "semester": "2026-27 Semester 1",
+        "schedule": "Thu 11:00-13:00",
+        "location": "Studio M1"
+      }
+    ]
+  }
+]

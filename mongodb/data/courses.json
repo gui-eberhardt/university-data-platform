@@ -1,0 +1,173 @@
+[
+  {
+    "_id": 1,
+    "course_code": "CS400",
+    "title": "BSc in Computer Science",
+    "credits": 240,
+    "department": {
+      "department_id": 1,
+      "name": "School of Computing",
+      "building": "Tech Building",
+      "phone": "01-555-0101"
+    },
+    "modules": [
+      {
+        "module_id": 1,
+        "module_code": "CS-PROG1",
+        "title": "Programming Fundamentals"
+      },
+      {
+        "module_id": 2,
+        "module_code": "CS-DB1",
+        "title": "Database Systems"
+      },
+      {
+        "module_id": 3,
+        "module_code": "CS-STAT1",
+        "title": "Statistics"
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "_id": 2,
+    "course_code": "DA400",
+    "title": "BSc in Data Analytics",
+    "credits": 240,
+    "department": {
+      "department_id": 1,
+      "name": "School of Computing",
+      "building": "Tech Building",
+      "phone": "01-555-0101"
+    },
+    "modules": [
+      {
+        "module_id": 4,
+        "module_code": "DA-STAT1",
+        "title": "Statistics"
+      },
+      {
+        "module_id": 5,
+        "module_code": "DA-DB1",
+        "title": "Database Systems"
+      },
+      {
+        "module_id": 6,
+        "module_code": "DA-VIS1",
+        "title": "Data Visualisation"
+      }
+    ],
+    "prerequisites": [
+      {
+        "course_id": 1,
+        "course_code": "CS400",
+        "title": "BSc in Computer Science",
+        "min_grade": 50.0
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "course_code": "BUS400",
+    "title": "BA in Business",
+    "credits": 240,
+    "department": {
+      "department_id": 2,
+      "name": "School of Business",
+      "building": "Liffey Building",
+      "phone": "01-555-0102"
+    },
+    "modules": [
+      {
+        "module_id": 7,
+        "module_code": "BUS-MGT1",
+        "title": "Principles of Management"
+      },
+      {
+        "module_id": 8,
+        "module_code": "BUS-STAT1",
+        "title": "Statistics"
+      },
+      {
+        "module_id": 9,
+        "module_code": "BUS-ETH1",
+        "title": "Business Ethics"
+      }
+    ],
+    "prerequisites": []
+  },
+  {
+    "_id": 4,
+    "course_code": "ACC400",
+    "title": "BA in Accounting",
+    "credits": 240,
+    "department": {
+      "department_id": 2,
+      "name": "School of Business",
+      "building": "Liffey Building",
+      "phone": "01-555-0102"
+    },
+    "modules": [
+      {
+        "module_id": 10,
+        "module_code": "ACC-FIN1",
+        "title": "Financial Accounting"
+      },
+      {
+        "module_id": 11,
+        "module_code": "ACC-STAT1",
+        "title": "Statistics"
+      },
+      {
+        "module_id": 12,
+        "module_code": "ACC-ETH1",
+        "title": "Business Ethics"
+      }
+    ],
+    "prerequisites": [
+      {
+        "course_id": 3,
+        "course_code": "BUS400",
+        "title": "BA in Business",
+        "min_grade": 40.0
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "course_code": "DM400",
+    "title": "BA in Digital Marketing",
+    "credits": 240,
+    "department": {
+      "department_id": 3,
+      "name": "School of Marketing and Communications",
+      "building": "Media Block",
+      "phone": "01-555-0103"
+    },
+    "modules": [
+      {
+        "module_id": 13,
+        "module_code": "DM-STR1",
+        "title": "Digital Marketing Strategy"
+      },
+      {
+        "module_id": 14,
+        "module_code": "DM-VIS1",
+        "title": "Data Visualisation"
+      },
+      {
+        "module_id": 15,
+        "module_code": "DM-ETH1",
+        "title": "Business Ethics"
+      }
+    ],
+    "prerequisites": [
+      {
+        "course_id": 3,
+        "course_code": "BUS400",
+        "title": "BA in Business",
+        "min_grade": 40.0
+      }
+    ]
+  }
+]

@@ -1,0 +1,3626 @@
+[
+  {
+    "_id": 1,
+    "first_name": "Ana",
+    "last_name": "Costa",
+    "email": "ana.costa@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 1,
+        "registration_date": {
+          "$date": "2025-09-07T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 80.0,
+        "grade_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 15,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Dropped",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 65,
+        "registration_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 11,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 74.25,
+        "grade_date": {
+          "$date": "2026-06-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 67,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 78.75,
+        "grade_date": {
+          "$date": "2026-06-10T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "first_name": "Liam",
+    "last_name": "Murphy",
+    "email": "liam.murphy@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 8,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 86.5,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 22,
+        "registration_date": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 90.75,
+        "grade_date": {
+          "$date": "2025-12-26T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 74,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 95.25,
+        "grade_date": {
+          "$date": "2026-06-08T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "first_name": "Sofia",
+    "last_name": "Rossi",
+    "email": "sofia.rossi@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 2,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 81.25,
+        "grade_date": {
+          "$date": "2025-12-30T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 16,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 70.25,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 68,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 66.25,
+        "grade_date": {
+          "$date": "2026-06-05T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "first_name": "Conor",
+    "last_name": "Walsh",
+    "email": "conor.walsh@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 9,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 66.25,
+        "grade_date": {
+          "$date": "2025-12-28T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 23,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 67.75,
+        "grade_date": {
+          "$date": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 75,
+        "registration_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 84.5,
+        "grade_date": {
+          "$date": "2026-06-07T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "first_name": "Mei",
+    "last_name": "Chen",
+    "email": "mei.chen@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 3,
+        "registration_date": {
+          "$date": "2025-09-01T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 38.5,
+        "grade_date": {
+          "$date": "2026-01-07T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 17,
+        "registration_date": {
+          "$date": "2025-09-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 81.0,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 69,
+        "registration_date": {
+          "$date": "2026-01-15T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 74.25,
+        "grade_date": {
+          "$date": "2026-06-02T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 6,
+    "first_name": "Lucas",
+    "last_name": "Pereira",
+    "email": "lucas.pereira@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 10,
+        "registration_date": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 70.5,
+        "grade_date": {
+          "$date": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 24,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 85.5,
+        "grade_date": {
+          "$date": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 76,
+        "registration_date": {
+          "$date": "2026-01-14T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 69.0,
+        "grade_date": {
+          "$date": "2026-06-03T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 7,
+    "first_name": "Aoife",
+    "last_name": "Byrne",
+    "email": "aoife.byrne@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 4,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 72.5,
+        "grade_date": {
+          "$date": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 18,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 67.5,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 70,
+        "registration_date": {
+          "$date": "2026-01-12T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 67.75,
+        "grade_date": {
+          "$date": "2026-06-05T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 108,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 20,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 116,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 22,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      },
+      {
+        "registration_id": 124,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 24,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 8,
+    "first_name": "Omar",
+    "last_name": "Haddad",
+    "email": "omar.haddad@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 11,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 80.25,
+        "grade_date": {
+          "$date": "2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 25,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Dropped",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 66,
+        "registration_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 11,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 70.5,
+        "grade_date": {
+          "$date": "2026-06-11T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 77,
+        "registration_date": {
+          "$date": "2026-01-12T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 36.75,
+        "grade_date": {
+          "$date": "2026-06-10T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 112,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 21,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 120,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 23,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 128,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 25,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 9,
+    "first_name": "Emma",
+    "last_name": "Kelly",
+    "email": "emma.kelly@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 5,
+        "registration_date": {
+          "$date": "2025-09-07T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 55.25,
+        "grade_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 19,
+        "registration_date": {
+          "$date": "2025-09-02T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 75.0,
+        "grade_date": {
+          "$date": "2025-12-28T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 71,
+        "registration_date": {
+          "$date": "2026-01-12T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 32.5,
+        "grade_date": {
+          "$date": "2026-06-05T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 109,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 20,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 117,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 22,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      },
+      {
+        "registration_id": 125,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 24,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 10,
+    "first_name": "Daniel",
+    "last_name": "Novak",
+    "email": "daniel.novak@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 12,
+        "registration_date": {
+          "$date": "2025-09-01T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 71.75,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 26,
+        "registration_date": {
+          "$date": "2025-09-02T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 88.0,
+        "grade_date": {
+          "$date": "2026-01-04T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 78,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 59.75,
+        "grade_date": {
+          "$date": "2026-06-11T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 113,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 21,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 121,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 23,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 129,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 25,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 11,
+    "first_name": "Niamh",
+    "last_name": "Doyle",
+    "email": "niamh.doyle@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 6,
+        "registration_date": {
+          "$date": "2025-09-07T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 57.5,
+        "grade_date": {
+          "$date": "2026-01-07T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 20,
+        "registration_date": {
+          "$date": "2025-09-01T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 67.25,
+        "grade_date": {
+          "$date": "2026-01-04T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 72,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 73.0,
+        "grade_date": {
+          "$date": "2026-06-09T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 110,
+        "registration_date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 20,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 118,
+        "registration_date": {
+          "$date": "2026-09-10T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 22,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      },
+      {
+        "registration_id": 126,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 24,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 12,
+    "first_name": "Mateo",
+    "last_name": "Garcia",
+    "email": "mateo.garcia@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 13,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 65.25,
+        "grade_date": {
+          "$date": "2026-01-07T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 27,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 35.75,
+        "grade_date": {
+          "$date": "2025-12-26T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 79,
+        "registration_date": {
+          "$date": "2026-01-13T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 74.5,
+        "grade_date": {
+          "$date": "2026-06-04T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 114,
+        "registration_date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 21,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 122,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 23,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 130,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 25,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 13,
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "email": "priya.sharma@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 7,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 1,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 85.75,
+        "grade_date": {
+          "$date": "2025-12-26T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 21,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 3,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 65.0,
+        "grade_date": {
+          "$date": "2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 73,
+        "registration_date": {
+          "$date": "2026-01-12T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 12,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 67.0,
+        "grade_date": {
+          "$date": "2026-06-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 111,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 20,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 119,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 22,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      },
+      {
+        "registration_id": 127,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 24,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 14,
+    "first_name": "Sean",
+    "last_name": "Ryan",
+    "email": "sean.ryan@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 14,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 2,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        },
+        "grade": 96.25,
+        "grade_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 28,
+        "registration_date": {
+          "$date": "2025-09-04T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 4,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        },
+        "grade": 76.25,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 80,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "CS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "CS400",
+        "group_id": 13,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        },
+        "grade": 87.75,
+        "grade_date": {
+          "$date": "2026-05-30T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 115,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-STAT1",
+        "module_title": "Statistics",
+        "course_code": "DA400",
+        "group_id": 21,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 123,
+        "registration_date": {
+          "$date": "2026-09-05T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-DB1",
+        "module_title": "Database Systems",
+        "course_code": "DA400",
+        "group_id": 23,
+        "professor": {
+          "professor_id": 3,
+          "name": "Rajesh Nair"
+        }
+      },
+      {
+        "registration_id": 131,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DA-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DA400",
+        "group_id": 25,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 15,
+    "first_name": "Chloe",
+    "last_name": "Dubois",
+    "email": "chloe.dubois@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 29,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 81.5,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 47,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Dropped",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 81,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 14,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 68.5,
+        "grade_date": {
+          "$date": "2026-05-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 82,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 69.5,
+        "grade_date": {
+          "$date": "2026-06-06T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 16,
+    "first_name": "Rafael",
+    "last_name": "Silva",
+    "email": "rafael.silva@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 35,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 86.5,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 53,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 39.0,
+        "grade_date": {
+          "$date": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 88,
+        "registration_date": {
+          "$date": "2026-01-09T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 52.0,
+        "grade_date": {
+          "$date": "2026-05-30T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 17,
+    "first_name": "Grace",
+    "last_name": "McCarthy",
+    "email": "grace.mccarthy@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 41,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 80.0,
+        "grade_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 59,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 77.25,
+        "grade_date": {
+          "$date": "2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 94,
+        "registration_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 79.0,
+        "grade_date": {
+          "$date": "2026-06-02T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 18,
+    "first_name": "Yusuf",
+    "last_name": "Yilmaz",
+    "email": "yusuf.yilmaz@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 30,
+        "registration_date": {
+          "$date": "2025-09-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 34.5,
+        "grade_date": {
+          "$date": "2025-12-30T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 48,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 77.75,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 83,
+        "registration_date": {
+          "$date": "2026-01-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 37.5,
+        "grade_date": {
+          "$date": "2026-06-09T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 19,
+    "first_name": "Ciara",
+    "last_name": "Brennan",
+    "email": "ciara.brennan@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 36,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 31.75,
+        "grade_date": {
+          "$date": "2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 54,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 33.25,
+        "grade_date": {
+          "$date": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 89,
+        "registration_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 71.25,
+        "grade_date": {
+          "$date": "2026-06-03T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 20,
+    "first_name": "Tomas",
+    "last_name": "Kowalski",
+    "email": "tomas.kowalski@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 42,
+        "registration_date": {
+          "$date": "2025-09-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 68.75,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 60,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 84.5,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 95,
+        "registration_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 29.5,
+        "grade_date": {
+          "$date": "2026-06-09T00:00:00Z"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 21,
+    "first_name": "Isabel",
+    "last_name": "Santos",
+    "email": "isabel.santos@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 31,
+        "registration_date": {
+          "$date": "2025-09-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 96.0,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 49,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 60.0,
+        "grade_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 84,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 79.5,
+        "grade_date": {
+          "$date": "2026-06-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 140,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 146,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 152,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 22,
+    "first_name": "Patrick",
+    "last_name": "Gallagher",
+    "email": "patrick.gallagher@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 37,
+        "registration_date": {
+          "$date": "2025-09-01T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 38.25,
+        "grade_date": {
+          "$date": "2025-12-28T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 55,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 84.25,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 90,
+        "registration_date": {
+          "$date": "2026-01-13T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 69.25,
+        "grade_date": {
+          "$date": "2026-05-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 141,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 147,
+        "registration_date": {
+          "$date": "2026-09-05T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 153,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 23,
+    "first_name": "Hana",
+    "last_name": "Tanaka",
+    "email": "hana.tanaka@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 43,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 83.25,
+        "grade_date": {
+          "$date": "2026-01-04T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 61,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 81.75,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 96,
+        "registration_date": {
+          "$date": "2026-01-13T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 74.0,
+        "grade_date": {
+          "$date": "2026-05-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 142,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 148,
+        "registration_date": {
+          "$date": "2026-09-05T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 154,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 24,
+    "first_name": "Oisin",
+    "last_name": "Nolan",
+    "email": "oisin.nolan@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 32,
+        "registration_date": {
+          "$date": "2025-09-04T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 70.75,
+        "grade_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 50,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 82.25,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 85,
+        "registration_date": {
+          "$date": "2026-01-13T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 84.25,
+        "grade_date": {
+          "$date": "2026-06-09T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 143,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 149,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 155,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 25,
+    "first_name": "Laura",
+    "last_name": "Fischer",
+    "email": "laura.fischer@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 38,
+        "registration_date": {
+          "$date": "2025-09-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 73.0,
+        "grade_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 56,
+        "registration_date": {
+          "$date": "2025-09-02T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 52.25,
+        "grade_date": {
+          "$date": "2025-12-28T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 91,
+        "registration_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 75.0,
+        "grade_date": {
+          "$date": "2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 144,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 150,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 156,
+        "registration_date": {
+          "$date": "2026-09-10T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 26,
+    "first_name": "Kwame",
+    "last_name": "Mensah",
+    "email": "kwame.mensah@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-29T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 44,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 95.25,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 62,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 62.75,
+        "grade_date": {
+          "$date": "2025-12-27T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 97,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 64.5,
+        "grade_date": {
+          "$date": "2026-06-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 145,
+        "registration_date": {
+          "$date": "2026-09-10T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-FIN1",
+        "module_title": "Financial Accounting",
+        "course_code": "ACC400",
+        "group_id": 28,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        }
+      },
+      {
+        "registration_id": 151,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-STAT1",
+        "module_title": "Statistics",
+        "course_code": "ACC400",
+        "group_id": 29,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 157,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "ACC-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "ACC400",
+        "group_id": 30,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 27,
+    "first_name": "Sinead",
+    "last_name": "Quinn",
+    "email": "sinead.quinn@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-30T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 33,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 88.75,
+        "grade_date": {
+          "$date": "2025-12-26T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 51,
+        "registration_date": {
+          "$date": "2025-09-10T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 62.75,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 86,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 69.75,
+        "grade_date": {
+          "$date": "2026-06-10T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 158,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 164,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 170,
+        "registration_date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 28,
+    "first_name": "Pedro",
+    "last_name": "Almeida",
+    "email": "pedro.almeida@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-31T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 39,
+        "registration_date": {
+          "$date": "2025-09-03T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 65.5,
+        "grade_date": {
+          "$date": "2026-01-02T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 57,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 70.5,
+        "grade_date": {
+          "$date": "2025-12-26T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 92,
+        "registration_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 61.0,
+        "grade_date": {
+          "$date": "2026-05-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 159,
+        "registration_date": {
+          "$date": "2026-09-11T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 165,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 171,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 29,
+    "first_name": "Katie",
+    "last_name": "Hughes",
+    "email": "katie.hughes@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 45,
+        "registration_date": {
+          "$date": "2025-09-07T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 77.5,
+        "grade_date": {
+          "$date": "2026-01-05T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 63,
+        "registration_date": {
+          "$date": "2025-09-08T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 74.5,
+        "grade_date": {
+          "$date": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 98,
+        "registration_date": {
+          "$date": "2026-01-14T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 66.0,
+        "grade_date": {
+          "$date": "2026-05-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 160,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 166,
+        "registration_date": {
+          "$date": "2026-09-01T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 172,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 30,
+    "first_name": "Ahmed",
+    "last_name": "Rahman",
+    "email": "ahmed.rahman@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 34,
+        "registration_date": {
+          "$date": "2025-09-01T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 5,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 63.5,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 52,
+        "registration_date": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 8,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 80.5,
+        "grade_date": {
+          "$date": "2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 87,
+        "registration_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 15,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 61.0,
+        "grade_date": {
+          "$date": "2026-06-04T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 161,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 167,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 173,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 31,
+    "first_name": "Roisin",
+    "last_name": "Lynch",
+    "email": "roisin.lynch@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 40,
+        "registration_date": {
+          "$date": "2025-09-09T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 6,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 36.0,
+        "grade_date": {
+          "$date": "2026-01-08T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 58,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 9,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        },
+        "grade": 65.5,
+        "grade_date": {
+          "$date": "2025-12-29T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 93,
+        "registration_date": {
+          "$date": "2026-01-11T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 16,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 67.5,
+        "grade_date": {
+          "$date": "2026-06-09T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 162,
+        "registration_date": {
+          "$date": "2026-09-02T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 168,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 174,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 32,
+    "first_name": "Marco",
+    "last_name": "Bianchi",
+    "email": "marco.bianchi@student.example.ie",
+    "enrollment_date": {
+      "$date": "2025-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 46,
+        "registration_date": {
+          "$date": "2025-09-07T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 7,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 67.0,
+        "grade_date": {
+          "$date": "2026-01-06T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 64,
+        "registration_date": {
+          "$date": "2025-09-05T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 10,
+        "professor": {
+          "professor_id": 6,
+          "name": "Fiona Doherty"
+        },
+        "grade": 72.5,
+        "grade_date": {
+          "$date": "2026-01-03T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 99,
+        "registration_date": {
+          "$date": "2026-01-15T00:00:00Z"
+        },
+        "status": "Completed",
+        "semester": "2025-26 Semester 2",
+        "module_code": "BUS-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "BUS400",
+        "group_id": 17,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        },
+        "grade": 64.75,
+        "grade_date": {
+          "$date": "2026-05-31T00:00:00Z"
+        }
+      },
+      {
+        "registration_id": 163,
+        "registration_date": {
+          "$date": "2026-09-10T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-STR1",
+        "module_title": "Digital Marketing Strategy",
+        "course_code": "DM400",
+        "group_id": 31,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      },
+      {
+        "registration_id": 169,
+        "registration_date": {
+          "$date": "2026-09-05T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-VIS1",
+        "module_title": "Data Visualisation",
+        "course_code": "DM400",
+        "group_id": 32,
+        "professor": {
+          "professor_id": 8,
+          "name": "Stephen Lowe"
+        }
+      },
+      {
+        "registration_id": 175,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "DM-ETH1",
+        "module_title": "Business Ethics",
+        "course_code": "DM400",
+        "group_id": 33,
+        "professor": {
+          "professor_id": 7,
+          "name": "Nadia Farouk"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 33,
+    "first_name": "Jade",
+    "last_name": "Moore",
+    "email": "jade.moore@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-24T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 100,
+        "registration_date": {
+          "$date": "2026-09-10T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 18,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 104,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 19,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 34,
+    "first_name": "Eoin",
+    "last_name": "Flynn",
+    "email": "eoin.flynn@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-25T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 101,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 18,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 105,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Dropped",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 19,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 35,
+    "first_name": "Mariam",
+    "last_name": "Nasser",
+    "email": "mariam.nasser@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-26T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 102,
+        "registration_date": {
+          "$date": "2026-09-05T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 18,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 106,
+        "registration_date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 19,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 36,
+    "first_name": "Felix",
+    "last_name": "Weber",
+    "email": "felix.weber@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-27T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 103,
+        "registration_date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-PROG1",
+        "module_title": "Programming Fundamentals",
+        "course_code": "CS400",
+        "group_id": 18,
+        "professor": {
+          "professor_id": 1,
+          "name": "Patrick OBrien"
+        }
+      },
+      {
+        "registration_id": 107,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "CS-DB1",
+        "module_title": "Database Systems",
+        "course_code": "CS400",
+        "group_id": 19,
+        "professor": {
+          "professor_id": 2,
+          "name": "Helen Murray"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 37,
+    "first_name": "Orla",
+    "last_name": "Healy",
+    "email": "orla.healy@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-28T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 132,
+        "registration_date": {
+          "$date": "2026-09-09T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 26,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 136,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 27,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 38,
+    "first_name": "Diego",
+    "last_name": "Torres",
+    "email": "diego.torres@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-29T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 133,
+        "registration_date": {
+          "$date": "2026-09-08T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 26,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 137,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 27,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 39,
+    "first_name": "Aisling",
+    "last_name": "Burke",
+    "email": "aisling.burke@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-30T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 134,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 26,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 138,
+        "registration_date": {
+          "$date": "2026-09-06T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 27,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  },
+  {
+    "_id": 40,
+    "first_name": "Ivan",
+    "last_name": "Petrov",
+    "email": "ivan.petrov@student.example.ie",
+    "enrollment_date": {
+      "$date": "2026-08-31T00:00:00Z"
+    },
+    "registrations": [
+      {
+        "registration_id": 135,
+        "registration_date": {
+          "$date": "2026-09-04T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-MGT1",
+        "module_title": "Principles of Management",
+        "course_code": "BUS400",
+        "group_id": 26,
+        "professor": {
+          "professor_id": 4,
+          "name": "Carla Mendes"
+        }
+      },
+      {
+        "registration_id": 139,
+        "registration_date": {
+          "$date": "2026-09-03T00:00:00Z"
+        },
+        "status": "Registered",
+        "semester": "2026-27 Semester 1",
+        "module_code": "BUS-STAT1",
+        "module_title": "Statistics",
+        "course_code": "BUS400",
+        "group_id": 27,
+        "professor": {
+          "professor_id": 5,
+          "name": "Thomas Keane"
+        }
+      }
+    ]
+  }
+]
