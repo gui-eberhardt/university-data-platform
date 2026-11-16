@@ -1,0 +1,16 @@
+module_id,module_code,module_title,course_code,department_name,total_registrations,total_dropped,total_grades,average_grade,pass_rate_pct
+12,ACC-ETH1,Business Ethics,ACC400,School of Business,6,0,0,,
+10,ACC-FIN1,Financial Accounting,ACC400,School of Business,6,0,0,,
+11,ACC-STAT1,Statistics,ACC400,School of Business,6,0,0,,
+9,BUS-ETH1,Business Ethics,BUS400,School of Business,18,0,18,65.29,88.9
+7,BUS-MGT1,Principles of Management,BUS400,School of Business,22,0,18,68.76,77.8
+8,BUS-STAT1,Statistics,BUS400,School of Business,23,1,18,68.32,88.9
+2,CS-DB1,Database Systems,CS400,School of Computing,20,3,14,72.48,92.9
+1,CS-PROG1,Programming Fundamentals,CS400,School of Computing,18,0,14,71.96,92.9
+3,CS-STAT1,Statistics,CS400,School of Computing,14,0,14,69.07,85.7
+5,DA-DB1,Database Systems,DA400,School of Computing,8,0,0,,
+4,DA-STAT1,Statistics,DA400,School of Computing,8,0,0,,
+6,DA-VIS1,Data Visualisation,DA400,School of Computing,8,0,0,,
+15,DM-ETH1,Business Ethics,DM400,School of Marketing and Communications,6,0,0,,
+13,DM-STR1,Digital Marketing Strategy,DM400,School of Marketing and Communications,6,0,0,,
+14,DM-VIS1,Data Visualisation,DM400,School of Marketing and Communications,6,0,0,,

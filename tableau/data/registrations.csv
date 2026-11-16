@@ -1,0 +1,176 @@
+registration_id,registration_date,status,semester,semester_start,student_id,student_name,enrollment_year,department,course_code,course_title,module_code,module_title,group_id,professor,grade,grade_band,result
+1,2025-09-07,Completed,2025-26 Semester 1,2025-09-15,1,Ana Costa,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,80.00,First,Passed
+2,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,3,Sofia Rossi,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,81.25,First,Passed
+3,2025-09-01,Completed,2025-26 Semester 1,2025-09-15,5,Mei Chen,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,38.50,Fail,Failed
+4,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,7,Aoife Byrne,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,72.50,First,Passed
+5,2025-09-07,Completed,2025-26 Semester 1,2025-09-15,9,Emma Kelly,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,55.25,2:2,Passed
+6,2025-09-07,Completed,2025-26 Semester 1,2025-09-15,11,Niamh Doyle,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,57.50,2:2,Passed
+7,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,13,Priya Sharma,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,1,Patrick OBrien,85.75,First,Passed
+8,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,2,Liam Murphy,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,86.50,First,Passed
+9,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,4,Conor Walsh,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,66.25,2:1,Passed
+10,2025-09-09,Completed,2025-26 Semester 1,2025-09-15,6,Lucas Pereira,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,70.50,First,Passed
+11,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,8,Omar Haddad,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,80.25,First,Passed
+12,2025-09-01,Completed,2025-26 Semester 1,2025-09-15,10,Daniel Novak,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,71.75,First,Passed
+13,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,12,Mateo Garcia,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,65.25,2:1,Passed
+14,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,14,Sean Ryan,2025,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2,Helen Murray,96.25,First,Passed
+15,2025-09-03,Dropped,2025-26 Semester 1,2025-09-15,1,Ana Costa,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,,No grade yet,
+16,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,3,Sofia Rossi,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,70.25,First,Passed
+17,2025-09-11,Completed,2025-26 Semester 1,2025-09-15,5,Mei Chen,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,81.00,First,Passed
+18,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,7,Aoife Byrne,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,67.50,2:1,Passed
+19,2025-09-02,Completed,2025-26 Semester 1,2025-09-15,9,Emma Kelly,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,75.00,First,Passed
+20,2025-09-01,Completed,2025-26 Semester 1,2025-09-15,11,Niamh Doyle,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,67.25,2:1,Passed
+21,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,13,Priya Sharma,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,3,Rajesh Nair,65.00,2:1,Passed
+22,2025-09-09,Completed,2025-26 Semester 1,2025-09-15,2,Liam Murphy,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,90.75,First,Passed
+23,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,4,Conor Walsh,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,67.75,2:1,Passed
+24,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,6,Lucas Pereira,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,85.50,First,Passed
+25,2025-09-06,Dropped,2025-26 Semester 1,2025-09-15,8,Omar Haddad,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,,No grade yet,
+26,2025-09-02,Completed,2025-26 Semester 1,2025-09-15,10,Daniel Novak,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,88.00,First,Passed
+27,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,12,Mateo Garcia,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,35.75,Fail,Failed
+28,2025-09-04,Completed,2025-26 Semester 1,2025-09-15,14,Sean Ryan,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,4,Patrick OBrien,76.25,First,Passed
+29,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,15,Chloe Dubois,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,81.50,First,Passed
+30,2025-09-11,Completed,2025-26 Semester 1,2025-09-15,18,Yusuf Yilmaz,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,34.50,Fail,Failed
+31,2025-09-11,Completed,2025-26 Semester 1,2025-09-15,21,Isabel Santos,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,96.00,First,Passed
+32,2025-09-04,Completed,2025-26 Semester 1,2025-09-15,24,Oisin Nolan,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,70.75,First,Passed
+33,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,27,Sinead Quinn,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,88.75,First,Passed
+34,2025-09-01,Completed,2025-26 Semester 1,2025-09-15,30,Ahmed Rahman,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,5,Carla Mendes,63.50,2:1,Passed
+35,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,16,Rafael Silva,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,86.50,First,Passed
+36,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,19,Ciara Brennan,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,31.75,Fail,Failed
+37,2025-09-01,Completed,2025-26 Semester 1,2025-09-15,22,Patrick Gallagher,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,38.25,Fail,Failed
+38,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,25,Laura Fischer,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,73.00,First,Passed
+39,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,28,Pedro Almeida,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,65.50,2:1,Passed
+40,2025-09-09,Completed,2025-26 Semester 1,2025-09-15,31,Roisin Lynch,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,6,Thomas Keane,36.00,Fail,Failed
+41,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,17,Grace McCarthy,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,80.00,First,Passed
+42,2025-09-11,Completed,2025-26 Semester 1,2025-09-15,20,Tomas Kowalski,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,68.75,2:1,Passed
+43,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,23,Hana Tanaka,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,83.25,First,Passed
+44,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,26,Kwame Mensah,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,95.25,First,Passed
+45,2025-09-07,Completed,2025-26 Semester 1,2025-09-15,29,Katie Hughes,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,77.50,First,Passed
+46,2025-09-07,Completed,2025-26 Semester 1,2025-09-15,32,Marco Bianchi,2025,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,7,Fiona Doherty,67.00,2:1,Passed
+47,2025-09-06,Dropped,2025-26 Semester 1,2025-09-15,15,Chloe Dubois,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,,No grade yet,
+48,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,18,Yusuf Yilmaz,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,77.75,First,Passed
+49,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,21,Isabel Santos,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,60.00,2:1,Passed
+50,2025-09-06,Completed,2025-26 Semester 1,2025-09-15,24,Oisin Nolan,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,82.25,First,Passed
+51,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,27,Sinead Quinn,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,62.75,2:1,Passed
+52,2025-09-09,Completed,2025-26 Semester 1,2025-09-15,30,Ahmed Rahman,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,8,Carla Mendes,80.50,First,Passed
+53,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,16,Rafael Silva,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,39.00,Fail,Failed
+54,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,19,Ciara Brennan,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,33.25,Fail,Failed
+55,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,22,Patrick Gallagher,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,84.25,First,Passed
+56,2025-09-02,Completed,2025-26 Semester 1,2025-09-15,25,Laura Fischer,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,52.25,2:2,Passed
+57,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,28,Pedro Almeida,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,70.50,First,Passed
+58,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,31,Roisin Lynch,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,9,Thomas Keane,65.50,2:1,Passed
+59,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,17,Grace McCarthy,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,77.25,First,Passed
+60,2025-09-10,Completed,2025-26 Semester 1,2025-09-15,20,Tomas Kowalski,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,84.50,First,Passed
+61,2025-09-03,Completed,2025-26 Semester 1,2025-09-15,23,Hana Tanaka,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,81.75,First,Passed
+62,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,26,Kwame Mensah,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,62.75,2:1,Passed
+63,2025-09-08,Completed,2025-26 Semester 1,2025-09-15,29,Katie Hughes,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,74.50,First,Passed
+64,2025-09-05,Completed,2025-26 Semester 1,2025-09-15,32,Marco Bianchi,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,10,Fiona Doherty,72.50,First,Passed
+65,2026-01-06,Completed,2025-26 Semester 2,2026-01-19,1,Ana Costa,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,11,Patrick OBrien,74.25,First,Passed
+66,2026-01-06,Completed,2025-26 Semester 2,2026-01-19,8,Omar Haddad,2025,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,11,Patrick OBrien,70.50,First,Passed
+67,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,1,Ana Costa,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,78.75,First,Passed
+68,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,3,Sofia Rossi,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,66.25,2:1,Passed
+69,2026-01-15,Completed,2025-26 Semester 2,2026-01-19,5,Mei Chen,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,74.25,First,Passed
+70,2026-01-12,Completed,2025-26 Semester 2,2026-01-19,7,Aoife Byrne,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,67.75,2:1,Passed
+71,2026-01-12,Completed,2025-26 Semester 2,2026-01-19,9,Emma Kelly,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,32.50,Fail,Failed
+72,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,11,Niamh Doyle,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,73.00,First,Passed
+73,2026-01-12,Completed,2025-26 Semester 2,2026-01-19,13,Priya Sharma,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,12,Helen Murray,67.00,2:1,Passed
+74,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,2,Liam Murphy,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,95.25,First,Passed
+75,2026-01-06,Completed,2025-26 Semester 2,2026-01-19,4,Conor Walsh,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,84.50,First,Passed
+76,2026-01-14,Completed,2025-26 Semester 2,2026-01-19,6,Lucas Pereira,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,69.00,2:1,Passed
+77,2026-01-12,Completed,2025-26 Semester 2,2026-01-19,8,Omar Haddad,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,36.75,Fail,Failed
+78,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,10,Daniel Novak,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,59.75,2:2,Passed
+79,2026-01-13,Completed,2025-26 Semester 2,2026-01-19,12,Mateo Garcia,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,74.50,First,Passed
+80,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,14,Sean Ryan,2025,School of Computing,CS400,BSc in Computer Science,CS-STAT1,Statistics,13,Rajesh Nair,87.75,First,Passed
+81,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,15,Chloe Dubois,2025,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,14,Carla Mendes,68.50,2:1,Passed
+82,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,15,Chloe Dubois,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,69.50,2:1,Passed
+83,2026-01-10,Completed,2025-26 Semester 2,2026-01-19,18,Yusuf Yilmaz,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,37.50,Fail,Failed
+84,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,21,Isabel Santos,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,79.50,First,Passed
+85,2026-01-13,Completed,2025-26 Semester 2,2026-01-19,24,Oisin Nolan,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,84.25,First,Passed
+86,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,27,Sinead Quinn,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,69.75,2:1,Passed
+87,2026-01-06,Completed,2025-26 Semester 2,2026-01-19,30,Ahmed Rahman,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,15,Thomas Keane,61.00,2:1,Passed
+88,2026-01-09,Completed,2025-26 Semester 2,2026-01-19,16,Rafael Silva,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,52.00,2:2,Passed
+89,2026-01-05,Completed,2025-26 Semester 2,2026-01-19,19,Ciara Brennan,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,71.25,First,Passed
+90,2026-01-13,Completed,2025-26 Semester 2,2026-01-19,22,Patrick Gallagher,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,69.25,2:1,Passed
+91,2026-01-08,Completed,2025-26 Semester 2,2026-01-19,25,Laura Fischer,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,75.00,First,Passed
+92,2026-01-06,Completed,2025-26 Semester 2,2026-01-19,28,Pedro Almeida,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,61.00,2:1,Passed
+93,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,31,Roisin Lynch,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,16,Fiona Doherty,67.50,2:1,Passed
+94,2026-01-05,Completed,2025-26 Semester 2,2026-01-19,17,Grace McCarthy,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,79.00,First,Passed
+95,2026-01-05,Completed,2025-26 Semester 2,2026-01-19,20,Tomas Kowalski,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,29.50,Fail,Failed
+96,2026-01-13,Completed,2025-26 Semester 2,2026-01-19,23,Hana Tanaka,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,74.00,First,Passed
+97,2026-01-11,Completed,2025-26 Semester 2,2026-01-19,26,Kwame Mensah,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,64.50,2:1,Passed
+98,2026-01-14,Completed,2025-26 Semester 2,2026-01-19,29,Katie Hughes,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,66.00,2:1,Passed
+99,2026-01-15,Completed,2025-26 Semester 2,2026-01-19,32,Marco Bianchi,2025,School of Business,BUS400,BA in Business,BUS-ETH1,Business Ethics,17,Carla Mendes,64.75,2:1,Passed
+100,2026-09-10,Registered,2026-27 Semester 1,2026-09-14,33,Jade Moore,2026,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,18,Patrick OBrien,,No grade yet,
+101,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,34,Eoin Flynn,2026,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,18,Patrick OBrien,,No grade yet,
+102,2026-09-05,Registered,2026-27 Semester 1,2026-09-14,35,Mariam Nasser,2026,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,18,Patrick OBrien,,No grade yet,
+103,2026-09-07,Registered,2026-27 Semester 1,2026-09-14,36,Felix Weber,2026,School of Computing,CS400,BSc in Computer Science,CS-PROG1,Programming Fundamentals,18,Patrick OBrien,,No grade yet,
+104,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,33,Jade Moore,2026,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,19,Helen Murray,,No grade yet,
+105,2026-09-04,Dropped,2026-27 Semester 1,2026-09-14,34,Eoin Flynn,2026,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,19,Helen Murray,,No grade yet,
+106,2026-09-07,Registered,2026-27 Semester 1,2026-09-14,35,Mariam Nasser,2026,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,19,Helen Murray,,No grade yet,
+107,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,36,Felix Weber,2026,School of Computing,CS400,BSc in Computer Science,CS-DB1,Database Systems,19,Helen Murray,,No grade yet,
+108,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,7,Aoife Byrne,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,20,Rajesh Nair,,No grade yet,
+109,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,9,Emma Kelly,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,20,Rajesh Nair,,No grade yet,
+110,2026-09-07,Registered,2026-27 Semester 1,2026-09-14,11,Niamh Doyle,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,20,Rajesh Nair,,No grade yet,
+111,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,13,Priya Sharma,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,20,Rajesh Nair,,No grade yet,
+112,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,8,Omar Haddad,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,21,Patrick OBrien,,No grade yet,
+113,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,10,Daniel Novak,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,21,Patrick OBrien,,No grade yet,
+114,2026-09-07,Registered,2026-27 Semester 1,2026-09-14,12,Mateo Garcia,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,21,Patrick OBrien,,No grade yet,
+115,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,14,Sean Ryan,2025,School of Computing,DA400,BSc in Data Analytics,DA-STAT1,Statistics,21,Patrick OBrien,,No grade yet,
+116,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,7,Aoife Byrne,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,22,Helen Murray,,No grade yet,
+117,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,9,Emma Kelly,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,22,Helen Murray,,No grade yet,
+118,2026-09-10,Registered,2026-27 Semester 1,2026-09-14,11,Niamh Doyle,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,22,Helen Murray,,No grade yet,
+119,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,13,Priya Sharma,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,22,Helen Murray,,No grade yet,
+120,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,8,Omar Haddad,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,23,Rajesh Nair,,No grade yet,
+121,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,10,Daniel Novak,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,23,Rajesh Nair,,No grade yet,
+122,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,12,Mateo Garcia,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,23,Rajesh Nair,,No grade yet,
+123,2026-09-05,Registered,2026-27 Semester 1,2026-09-14,14,Sean Ryan,2025,School of Computing,DA400,BSc in Data Analytics,DA-DB1,Database Systems,23,Rajesh Nair,,No grade yet,
+124,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,7,Aoife Byrne,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,24,Patrick OBrien,,No grade yet,
+125,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,9,Emma Kelly,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,24,Patrick OBrien,,No grade yet,
+126,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,11,Niamh Doyle,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,24,Patrick OBrien,,No grade yet,
+127,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,13,Priya Sharma,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,24,Patrick OBrien,,No grade yet,
+128,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,8,Omar Haddad,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,25,Helen Murray,,No grade yet,
+129,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,10,Daniel Novak,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,25,Helen Murray,,No grade yet,
+130,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,12,Mateo Garcia,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,25,Helen Murray,,No grade yet,
+131,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,14,Sean Ryan,2025,School of Computing,DA400,BSc in Data Analytics,DA-VIS1,Data Visualisation,25,Helen Murray,,No grade yet,
+132,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,37,Orla Healy,2026,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,26,Carla Mendes,,No grade yet,
+133,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,38,Diego Torres,2026,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,26,Carla Mendes,,No grade yet,
+134,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,39,Aisling Burke,2026,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,26,Carla Mendes,,No grade yet,
+135,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,40,Ivan Petrov,2026,School of Business,BUS400,BA in Business,BUS-MGT1,Principles of Management,26,Carla Mendes,,No grade yet,
+136,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,37,Orla Healy,2026,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,27,Thomas Keane,,No grade yet,
+137,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,38,Diego Torres,2026,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,27,Thomas Keane,,No grade yet,
+138,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,39,Aisling Burke,2026,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,27,Thomas Keane,,No grade yet,
+139,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,40,Ivan Petrov,2026,School of Business,BUS400,BA in Business,BUS-STAT1,Statistics,27,Thomas Keane,,No grade yet,
+140,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,21,Isabel Santos,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+141,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,22,Patrick Gallagher,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+142,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,23,Hana Tanaka,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+143,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,24,Oisin Nolan,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+144,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,25,Laura Fischer,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+145,2026-09-10,Registered,2026-27 Semester 1,2026-09-14,26,Kwame Mensah,2025,School of Business,ACC400,BA in Accounting,ACC-FIN1,Financial Accounting,28,Fiona Doherty,,No grade yet,
+146,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,21,Isabel Santos,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+147,2026-09-05,Registered,2026-27 Semester 1,2026-09-14,22,Patrick Gallagher,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+148,2026-09-05,Registered,2026-27 Semester 1,2026-09-14,23,Hana Tanaka,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+149,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,24,Oisin Nolan,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+150,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,25,Laura Fischer,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+151,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,26,Kwame Mensah,2025,School of Business,ACC400,BA in Accounting,ACC-STAT1,Statistics,29,Carla Mendes,,No grade yet,
+152,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,21,Isabel Santos,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+153,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,22,Patrick Gallagher,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+154,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,23,Hana Tanaka,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+155,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,24,Oisin Nolan,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+156,2026-09-10,Registered,2026-27 Semester 1,2026-09-14,25,Laura Fischer,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+157,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,26,Kwame Mensah,2025,School of Business,ACC400,BA in Accounting,ACC-ETH1,Business Ethics,30,Thomas Keane,,No grade yet,
+158,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,27,Sinead Quinn,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+159,2026-09-11,Registered,2026-27 Semester 1,2026-09-14,28,Pedro Almeida,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+160,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,29,Katie Hughes,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+161,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,30,Ahmed Rahman,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+162,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,31,Roisin Lynch,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+163,2026-09-10,Registered,2026-27 Semester 1,2026-09-14,32,Marco Bianchi,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,31,Nadia Farouk,,No grade yet,
+164,2026-09-06,Registered,2026-27 Semester 1,2026-09-14,27,Sinead Quinn,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+165,2026-09-02,Registered,2026-27 Semester 1,2026-09-14,28,Pedro Almeida,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+166,2026-09-01,Registered,2026-27 Semester 1,2026-09-14,29,Katie Hughes,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+167,2026-09-08,Registered,2026-27 Semester 1,2026-09-14,30,Ahmed Rahman,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+168,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,31,Roisin Lynch,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+169,2026-09-05,Registered,2026-27 Semester 1,2026-09-14,32,Marco Bianchi,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-VIS1,Data Visualisation,32,Stephen Lowe,,No grade yet,
+170,2026-09-07,Registered,2026-27 Semester 1,2026-09-14,27,Sinead Quinn,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
+171,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,28,Pedro Almeida,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
+172,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,29,Katie Hughes,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
+173,2026-09-03,Registered,2026-27 Semester 1,2026-09-14,30,Ahmed Rahman,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
+174,2026-09-04,Registered,2026-27 Semester 1,2026-09-14,31,Roisin Lynch,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
+175,2026-09-09,Registered,2026-27 Semester 1,2026-09-14,32,Marco Bianchi,2025,School of Marketing and Communications,DM400,BA in Digital Marketing,DM-ETH1,Business Ethics,33,Nadia Farouk,,No grade yet,
