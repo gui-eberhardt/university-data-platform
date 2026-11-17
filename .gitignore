@@ -1,10 +1,13 @@
-# Editor / sistema
+# Editor / OS
 .vscode/
 Thumbs.db
 
-# Arquivos temporários do Word/Excel
+# Temporary Word/Excel files
 ~$*
 
-# Relatório com dados pessoais (número de estudante)
+# Report with personal data (student number)
 report/*.docx
 report/*.pdf
+
+# Tableau extracts (generated copies of the CSVs; the .twbx already contains them)
+*.hyper
