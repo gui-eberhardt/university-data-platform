@@ -1,5 +1,5 @@
 -- =====================================================================
--- University Data Platform: security (roles) and performance (index + EXPLAIN)
+-- Guilherme University Data Platform: security (roles) and performance (index + EXPLAIN)
 -- Run AFTER 01, 02, 05 and 06 (the roles use the views from 06).
 -- Run in the pgAdmin Query Tool. Run the tests (1.3 and section 2) one
 -- statement at a time.
@@ -62,7 +62,7 @@ END $$;
 REVOKE ALL ON ALL TABLES IN SCHEMA public
     FROM registrar_admin, academic_staff, student_advisor, data_analyst, auditor;
 
-GRANT USAGE ON SCHEMA public
+GRANT USAGE ON SCHEMA public, guilherme_university
     TO registrar_admin, academic_staff, student_advisor, data_analyst, auditor;
 
 -- Registrar admin: read and change data in every table and view (no DDL)
