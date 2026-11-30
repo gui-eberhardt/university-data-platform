@@ -1,5 +1,5 @@
 // =====================================================================
-// University Data Platform: MongoDB, part 2 - CRUD and aggregation
+// Guilherme University Data Platform: MongoDB, part 2 - CRUD and aggregation
 // Run AFTER importing mongodb/data/*.json into university_db (see README steps).
 // Run ONE BLOCK AT A TIME in the Compass MONGOSH shell and look at the result.
 // To start again from the original data: drop the collections and import the JSON again.
@@ -42,6 +42,34 @@ db.students.insertOne({
   registrations: []
 });
 
+
+// 1.3  Business question: The university launches two evening short courses.
+//      How do we add several documents in one operation?
+// insertMany adds an array of documents at once. Both courses embed their
+// department, like the courses loaded from the CSVs.
+db.courses.insertMany([
+  {
+    _id: 101,
+    course_code: "SC-SQL",
+    title: "Evening Certificate in SQL",
+    credits: 10,
+    department: { department_id: 1, name: "School of Computing",
+                  building: "Tech Building", phone: "01-555-0101" },
+    modules: [ { module_id: 101, module_code: "SC-SQL1", title: "SQL for Beginners" } ],
+    prerequisites: []
+  },
+  {
+    _id: 102,
+    course_code: "SC-XL",
+    title: "Evening Certificate in Excel Analytics",
+    credits: 10,
+    department: { department_id: 2, name: "School of Business",
+                  building: "Liffey Building", phone: "01-555-0102" },
+    modules: [ { module_id: 102, module_code: "SC-XL1", title: "Excel for Analysis" } ],
+    prerequisites: []
+  }
+]);
+db.courses.countDocuments();   // check: 7 (5 + 2 short courses)
 
 // =====================================================================
 // Section 2: READ (find)
@@ -153,11 +181,25 @@ db.professors.updateMany(
 );
 
 
+// 3.4  Business question: A class group moves to a new room. How do we update it?
+// $set with the positional operator changes one field of the matching
+// array element: here, the location of group 22 taught by professor 2.
+db.professors.updateOne(
+  { _id: 2, "groups.group_id": 22 },
+  { $set: { "groups.$.location": "Room A105" } }
+);
+db.professors.findOne(
+  { _id: 2, "groups.group_id": 22 },
+  { first_name: 1, last_name: 1, "groups.$": 1 }
+);   // check
+
+
 // =====================================================================
 // Section 4: DELETE
 // =====================================================================
 
 // 4.1  Business question: How do we remove dropped registrations from past semesters?
+// (This removes array ELEMENTS with $pull; 4.2 to 4.4 remove whole DOCUMENTS.)
 // $pull removes array elements that match a condition, inside every document.
 // (In a real system you would archive them first.)
 db.students.updateMany(
@@ -178,6 +220,12 @@ db.students.deleteMany({ registrations: { $size: 0 } });
 db.students.deleteOne({ _id: 41 });
 
 db.students.countDocuments();   // check: back to 40
+
+// 4.4  Business question: The evening short courses were cancelled.
+//      How do we remove them?
+// deleteMany removes every document that matches the filter.
+db.courses.deleteMany({ course_code: { $in: ["SC-SQL", "SC-XL"] } });
+db.courses.countDocuments();    // check: back to 5
 
 
 // =====================================================================
