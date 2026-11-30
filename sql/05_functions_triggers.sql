@@ -1,10 +1,17 @@
 -- =====================================================================
--- University Data Platform: functions and triggers
+-- Guilherme University Data Platform: functions and triggers
 -- Run AFTER 01_schema.sql and 02_load_data.sql.
 -- The script can be run more than once: it uses CREATE OR REPLACE,
 -- CREATE TABLE IF NOT EXISTS and DROP TRIGGER IF EXISTS.
 -- Section 3 contains tests: run each test block on its own.
+--
+-- All functions live in the schema guilherme_university, named after the university.
+-- A schema is a namespace inside the database: it groups the university's
+-- business logic and keeps it apart from the tables in public.
+-- Functions are called with the schema name: guilherme_university.fn_student_average(1)
 -- =====================================================================
+
+CREATE SCHEMA IF NOT EXISTS guilherme_university;
 
 
 -- =====================================================================
@@ -17,7 +24,7 @@
 -- Business question: What is the average grade of a given student?
 -- Returns NULL when the student has no grades yet.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION fn_student_average(p_student_id INT)
+CREATE OR REPLACE FUNCTION guilherme_university.fn_student_average(p_student_id INT)
 RETURNS NUMERIC
 LANGUAGE sql
 AS $$
@@ -28,10 +35,10 @@ AS $$
 $$;
 
 -- Usage:
-SELECT fn_student_average(1) AS average_student_1;
+SELECT guilherme_university.fn_student_average(1) AS average_student_1;
 
 SELECT s.student_id, s.first_name, s.last_name,
-       fn_student_average(s.student_id) AS average_grade
+       guilherme_university.fn_student_average(s.student_id) AS average_grade
 FROM students AS s
 ORDER BY average_grade DESC NULLS LAST
 LIMIT 10;
@@ -42,7 +49,7 @@ LIMIT 10;
 -- Business question: What is each professor's workload in a given semester?
 -- A table function is used in the FROM clause, like a table with parameters.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION fn_professor_workload(p_semester VARCHAR)
+CREATE OR REPLACE FUNCTION guilherme_university.fn_professor_workload(p_semester VARCHAR)
 RETURNS TABLE (
     professor_id   INT,
     professor_name TEXT,
@@ -66,7 +73,7 @@ AS $$
 $$;
 
 -- Usage:
-SELECT * FROM fn_professor_workload('2026-27 Semester 1');
+SELECT * FROM guilherme_university.fn_professor_workload('2026-27 Semester 1');
 
 
 -- ---------------------------------------------------------------------
@@ -76,7 +83,7 @@ SELECT * FROM fn_professor_workload('2026-27 Semester 1');
 -- Rule: for every prerequisite course, the student needs at least one grade
 --       >= min_grade in a module of that prerequisite course.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION fn_is_eligible(p_student_id INT, p_course_id INT)
+CREATE OR REPLACE FUNCTION guilherme_university.fn_is_eligible(p_student_id INT, p_course_id INT)
 RETURNS BOOLEAN
 LANGUAGE plpgsql
 AS $$
@@ -109,7 +116,7 @@ $$;
 
 -- Usage: eligibility of every student for every course that has prerequisites
 SELECT c.course_code, s.student_id, s.first_name, s.last_name,
-       fn_is_eligible(s.student_id, c.course_id) AS is_eligible
+       guilherme_university.fn_is_eligible(s.student_id, c.course_id) AS is_eligible
 FROM courses AS c
 CROSS JOIN students AS s
 WHERE c.course_id IN (SELECT course_id FROM course_prerequisites)
@@ -133,7 +140,7 @@ ORDER BY c.course_code, s.student_id;
 --                    who dropped the module?
 -- RAISE EXCEPTION cancels the INSERT or UPDATE.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION trg_fn_block_grade_on_dropped()
+CREATE OR REPLACE FUNCTION guilherme_university.trg_fn_block_grade_on_dropped()
 RETURNS trigger
 LANGUAGE plpgsql
 AS $$
@@ -157,7 +164,7 @@ DROP TRIGGER IF EXISTS trg_block_grade_on_dropped ON grades;
 CREATE TRIGGER trg_block_grade_on_dropped
 BEFORE INSERT OR UPDATE OF registration_id ON grades   -- new grade, or grade moved to another registration
 FOR EACH ROW
-EXECUTE FUNCTION trg_fn_block_grade_on_dropped();
+EXECUTE FUNCTION guilherme_university.trg_fn_block_grade_on_dropped();
 
 
 -- ---------------------------------------------------------------------
@@ -174,7 +181,7 @@ CREATE TABLE IF NOT EXISTS grade_audit (
     changed_at  TIMESTAMP    NOT NULL DEFAULT now()
 );
 
-CREATE OR REPLACE FUNCTION trg_fn_audit_grade_change()
+CREATE OR REPLACE FUNCTION guilherme_university.trg_fn_audit_grade_change()
 RETURNS trigger
 LANGUAGE plpgsql
 AS $$
@@ -190,7 +197,7 @@ CREATE TRIGGER trg_audit_grade_change
 AFTER UPDATE OF grade_value ON grades
 FOR EACH ROW
 WHEN (OLD.grade_value IS DISTINCT FROM NEW.grade_value)   -- only real changes
-EXECUTE FUNCTION trg_fn_audit_grade_change();
+EXECUTE FUNCTION guilherme_university.trg_fn_audit_grade_change();
 
 
 -- ---------------------------------------------------------------------
@@ -199,7 +206,7 @@ EXECUTE FUNCTION trg_fn_audit_grade_change();
 --                    automatically when a grade is recorded?
 -- When a grade is inserted, the registration moves from 'Registered' to 'Completed'.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION trg_fn_complete_registration()
+CREATE OR REPLACE FUNCTION guilherme_university.trg_fn_complete_registration()
 RETURNS trigger
 LANGUAGE plpgsql
 AS $$
@@ -216,7 +223,28 @@ DROP TRIGGER IF EXISTS trg_complete_registration ON grades;
 CREATE TRIGGER trg_complete_registration
 AFTER INSERT ON grades
 FOR EACH ROW
-EXECUTE FUNCTION trg_fn_complete_registration();
+EXECUTE FUNCTION guilherme_university.trg_fn_complete_registration();
+
+
+
+-- =====================================================================
+-- Section 2b: CLEAN-UP of old versions
+-- Earlier versions of this script created the functions in public.
+-- The triggers now use the guilherme_university versions, so the old ones can go.
+-- (IF EXISTS: no error when they were never created.)
+-- =====================================================================
+DROP FUNCTION IF EXISTS public.fn_student_average(INT);
+DROP FUNCTION IF EXISTS public.fn_professor_workload(VARCHAR);
+DROP FUNCTION IF EXISTS public.fn_is_eligible(INT, INT);
+DROP FUNCTION IF EXISTS public.trg_fn_block_grade_on_dropped();
+DROP FUNCTION IF EXISTS public.trg_fn_audit_grade_change();
+DROP FUNCTION IF EXISTS public.trg_fn_complete_registration();
+
+-- Check: the functions of the university schema
+SELECT routine_name, routine_type
+FROM information_schema.routines
+WHERE routine_schema = 'guilherme_university'
+ORDER BY routine_name;
 
 
 
