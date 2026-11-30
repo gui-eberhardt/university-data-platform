@@ -1,6 +1,6 @@
 -- =====================================================================
--- University Data Platform: views, cursors and transactions
--- Run AFTER 01, 02 and 05 (section 2 uses fn_student_average from 05).
+-- Guilherme University Data Platform: views, cursors and transactions
+-- Run AFTER 01, 02 and 05 (section 2 uses guilherme_university.fn_student_average from 05).
 --
 -- IMPORTANT: run sections 2.1 and 3 in the pgAdmin Query Tool, step by step.
 -- A transaction (and a SQL cursor) lives inside ONE session: BEGIN, the
@@ -102,6 +102,43 @@ SELECT * FROM vw_student_directory ORDER BY student_id LIMIT 10;
 
 
 
+-- ---------------------------------------------------------------------
+-- 1.4  MATERIALIZED VIEW (stored result, refreshed on demand)
+-- Business question: How does each department perform overall
+--                    (students, registrations, average grade, pass rate)?
+-- Unlike a normal view, a materialized view STORES its result like a table:
+-- reading it is fast, but it does not change until REFRESH is run
+-- (for example every night after the grades are loaded).
+-- DROP ... IF EXISTS keeps the script safe to re-run.
+-- ---------------------------------------------------------------------
+DROP MATERIALIZED VIEW IF EXISTS mv_department_summary;
+CREATE MATERIALIZED VIEW mv_department_summary AS
+SELECT d.department_name,
+       COUNT(DISTINCT c.course_id)                         AS courses,
+       COUNT(DISTINCT r.student_id)                        AS students,
+       COUNT(r.registration_id)                            AS registrations,
+       COUNT(gr.grade_id)                                  AS grades,
+       ROUND(AVG(gr.grade_value), 2)                       AS average_grade,
+       ROUND(100.0 * COUNT(*) FILTER (WHERE gr.grade_value >= 40)
+             / NULLIF(COUNT(gr.grade_id), 0), 1)           AS pass_rate_pct
+FROM departments AS d
+LEFT JOIN courses       AS c  ON d.department_id = c.department_id
+LEFT JOIN modules       AS m  ON c.course_id     = m.course_id
+LEFT JOIN class_groups  AS g  ON m.module_id     = g.module_id
+LEFT JOIN registrations AS r  ON g.group_id      = r.group_id
+LEFT JOIN grades        AS gr ON r.registration_id = gr.registration_id
+GROUP BY d.department_id, d.department_name;
+
+-- Usage: a query that reads the stored result
+SELECT department_name, students, average_grade, pass_rate_pct
+FROM mv_department_summary
+ORDER BY pass_rate_pct DESC NULLS LAST;
+
+-- After new grades arrive, the stored result is updated with:
+REFRESH MATERIALIZED VIEW mv_department_summary;
+
+
+
 -- =====================================================================
 -- Section 2: CURSORS
 -- A cursor walks through a result set row by row (or in batches), instead
@@ -122,9 +159,9 @@ BEGIN;
 DECLARE cur_at_risk CURSOR FOR
     SELECT s.student_id,
            s.first_name || ' ' || s.last_name AS student_name,
-           fn_student_average(s.student_id)   AS average_grade
+           guilherme_university.fn_student_average(s.student_id) AS average_grade
     FROM students AS s
-    WHERE fn_student_average(s.student_id) < 50
+    WHERE guilherme_university.fn_student_average(s.student_id) < 50
     ORDER BY average_grade;
 
 FETCH 5 FROM cur_at_risk;      -- first batch: the 5 lowest averages
@@ -135,13 +172,13 @@ COMMIT;
 
 
 -- ---------------------------------------------------------------------
--- 2.2  PL/pgSQL cursor: row-by-row processing with business rules
+-- 2.2  EXPLICIT cursor in PL/pgSQL: row-by-row processing with business rules
 -- Business question: Which students should receive an academic warning
 --                    letter, and how serious should it be?
 -- Rule: 1 failed module (grade below 40) = First warning, 2 or more = Final warning.
 -- Explicit cursor steps: DECLARE -> OPEN -> FETCH in a LOOP -> CLOSE.
 -- ---------------------------------------------------------------------
-CREATE OR REPLACE FUNCTION fn_academic_warnings()
+CREATE OR REPLACE FUNCTION guilherme_university.fn_academic_warnings()
 RETURNS TABLE (
     student_id     INT,
     student_name   TEXT,
@@ -186,7 +223,56 @@ END;
 $$;
 
 -- Usage:
-SELECT * FROM fn_academic_warnings();
+SELECT * FROM guilherme_university.fn_academic_warnings();
+
+
+-- ---------------------------------------------------------------------
+-- 2.3  IMPLICIT cursor: FOR ... IN SELECT ... LOOP
+-- Business question: Which courses have low demand this semester and need
+--                    a marketing push (fewer than 10 active registrations)?
+-- Here PostgreSQL opens, fetches and closes the cursor automatically:
+-- no DECLARE, OPEN, FETCH or CLOSE. Compare with the explicit cursor in 2.2.
+-- ---------------------------------------------------------------------
+CREATE OR REPLACE FUNCTION guilherme_university.fn_course_demand_report(p_semester VARCHAR)
+RETURNS TABLE (
+    course_code          VARCHAR,
+    course_title         VARCHAR,
+    active_registrations INT,
+    demand_flag          TEXT
+)
+LANGUAGE plpgsql
+AS $$
+DECLARE
+    v_course RECORD;
+BEGIN
+    FOR v_course IN                         -- implicit cursor over the courses
+        SELECT c.course_id, c.course_code, c.title
+        FROM courses AS c
+        ORDER BY c.course_code
+    LOOP
+        SELECT COUNT(*) INTO active_registrations
+        FROM registrations AS r
+        INNER JOIN class_groups         AS g  ON r.group_id  = g.group_id
+        INNER JOIN modules              AS m  ON g.module_id = m.module_id
+        INNER JOIN registration_periods AS rp ON g.period_id = rp.period_id
+        WHERE m.course_id = v_course.course_id
+          AND rp.semester = p_semester
+          AND r.status   <> 'Dropped';
+
+        course_code  := v_course.course_code;
+        course_title := v_course.title;
+        demand_flag  := CASE WHEN active_registrations < 10 THEN 'Low demand'
+                             ELSE 'OK' END;
+        RETURN NEXT;
+    END LOOP;
+END;
+$$;
+
+-- Usage:
+SELECT * FROM guilherme_university.fn_course_demand_report('2026-27 Semester 1');
+
+-- Clean-up: earlier versions created fn_academic_warnings in public
+DROP FUNCTION IF EXISTS public.fn_academic_warnings();
 
 
 
