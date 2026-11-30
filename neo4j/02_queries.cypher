@@ -1,5 +1,5 @@
 // =====================================================================
-// University Data Platform: Neo4j, part 2 - CREATE, MATCH, SET, paths, DELETE
+// Guilherme University Data Platform: Neo4j, part 2 - CREATE, MATCH, SET, paths, DELETE
 // Run AFTER 01_load_graph.cypher. Run ONE QUERY AT A TIME and look at the result
 // (table and graph view). To start again from the original data, run
 // 01_load_graph.cypher again.
@@ -38,32 +38,49 @@ CREATE (s)-[:REGISTERED_IN {registration_id: 176, registration_date: date(),
 RETURN s, g;
 
 
+// 1.3  Business question: The MSc needs its first module, taught by Patrick O'Brien.
+//      How do we add the module and connect it in one statement?
+// MATCH finds the existing nodes, CREATE adds the new node and two relationships.
+MATCH (msc:Course {course_code: "MSC500"})
+MATCH (p:Professor {professor_id: 1})
+CREATE (m:Module {module_id: 16, module_code: "MSC-ML1", title: "Machine Learning"})
+CREATE (m)-[:PART_OF]->(msc)
+CREATE (g:ClassGroup {group_id: 34, schedule: "Wed 18:00-20:00", location: "Lab 1"})
+CREATE (p)-[:TEACHES]->(g)
+CREATE (g)-[:OF_MODULE]->(m)
+RETURN msc, m, g, p;
+
 // =====================================================================
 // Section 2: MATCH (read)
+// Every query below filters with WHERE, the Cypher equivalent of SQL's WHERE.
 // =====================================================================
 
 // 2.1  Business question: What is the full transcript of student 18?
 // Follow the arrows: Student -> ClassGroup -> Module, and ClassGroup -> Semester.
-MATCH (s:Student {student_id: 18})-[r:REGISTERED_IN]->(g:ClassGroup)-[:OF_MODULE]->(m:Module),
+MATCH (s:Student)-[r:REGISTERED_IN]->(g:ClassGroup)-[:OF_MODULE]->(m:Module),
       (g)-[:IN_SEMESTER]->(sem:Semester)
+WHERE s.student_id = 18
 RETURN m.module_code AS module, m.title AS title, sem.semester AS semester,
        r.status AS status, r.grade AS grade
 ORDER BY sem.start_date;
 
 // 2.1b Same question, returned as a GRAPH: switch to the graph view for a screenshot.
-MATCH path = (s:Student {student_id: 18})-[:REGISTERED_IN]->(:ClassGroup)-[:OF_MODULE]->(:Module)
+MATCH path = (s:Student)-[:REGISTERED_IN]->(:ClassGroup)-[:OF_MODULE]->(:Module)
+WHERE s.student_id = 18
 RETURN path;
 
 // 2.2  Business question: Which professors have taught student 18?
 // Arrows can point in either direction in a pattern: <-[:TEACHES]- reads backwards.
-MATCH (s:Student {student_id: 18})-[:REGISTERED_IN]->(g:ClassGroup)<-[:TEACHES]-(p:Professor)
+MATCH (s:Student)-[:REGISTERED_IN]->(g:ClassGroup)<-[:TEACHES]-(p:Professor)
+WHERE s.student_id = 18
 RETURN p.first_name + " " + p.last_name AS professor, count(g) AS groups_taught
 ORDER BY groups_taught DESC;
 
 // 2.3  Business question: Who are student 7's classmates (study group suggestions)?
 // A typical GRAPH question: two students are connected through a shared ClassGroup.
 // In SQL this is a self-join on registrations; here it is one pattern.
-MATCH (me:Student {student_id: 7})-[:REGISTERED_IN]->(g:ClassGroup)<-[:REGISTERED_IN]-(other:Student)
+MATCH (me:Student)-[:REGISTERED_IN]->(g:ClassGroup)<-[:REGISTERED_IN]-(other:Student)
+WHERE me.student_id = 7 AND other <> me
 RETURN other.first_name + " " + other.last_name AS classmate, count(g) AS shared_groups
 ORDER BY shared_groups DESC, classmate;
 
@@ -79,7 +96,8 @@ ORDER BY failed_modules DESC, id;
 
 // 2.5  Business question: What is each professor's workload this semester?
 // OPTIONAL MATCH keeps the professor even if a group has no active students (like LEFT JOIN).
-MATCH (p:Professor)-[:TEACHES]->(g:ClassGroup)-[:IN_SEMESTER]->(:Semester {semester: "2026-27 Semester 1"})
+MATCH (p:Professor)-[:TEACHES]->(g:ClassGroup)-[:IN_SEMESTER]->(sem:Semester)
+WHERE sem.semester = "2026-27 Semester 1"
 OPTIONAL MATCH (g)<-[r:REGISTERED_IN]-(s:Student)
 WHERE r.status <> "Dropped"
 RETURN p.first_name + " " + p.last_name AS professor,
