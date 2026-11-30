@@ -1,6 +1,7 @@
 -- =====================================================================
--- University Data Platform: advanced queries
--- Section 1: JOINs
+-- Guilherme University Data Platform: advanced queries (read-only, safe to re-run)
+-- Section 1: JOINs (three examples are required; five are given)
+-- Every ON compares a foreign key with the primary key it references.
 -- =====================================================================
 
 
@@ -20,7 +21,6 @@ INNER JOIN registration_periods AS rp ON rp.period_id   = g.period_id
 WHERE rp.semester = '2026-27 Semester 1'
 GROUP BY p.professor_id, p.first_name, p.last_name
 ORDER BY total_students DESC;
--- Insight: workload is uneven: top professors teach twice as many students as the bottom three.
 
 
 -- ---------------------------------------------------------------------
@@ -48,9 +48,9 @@ ORDER BY total_modules DESC;
 SELECT s.student_id, s.first_name, s.last_name, m.module_code, r.status
 FROM registrations AS r
 INNER JOIN students     AS s  ON r.student_id = s.student_id
-INNER JOIN class_groups AS g  ON r.group_id = g.group_id
-INNER JOIN modules      AS m  ON g.module_id = m.module_id
-LEFT JOIN grades        AS gr ON r.registration_id = gr.registration_id
+INNER JOIN class_groups AS g  ON r.group_id   = g.group_id
+INNER JOIN modules      AS m  ON g.module_id  = m.module_id
+LEFT  JOIN grades       AS gr ON r.registration_id = gr.registration_id
 WHERE gr.grade_id IS NULL
   AND r.status <> 'Dropped'
 ORDER BY s.student_id, m.module_code;
@@ -65,9 +65,9 @@ SELECT d.department_name,
        COUNT(DISTINCT r.student_id) AS total_students
 FROM departments AS d
 INNER JOIN courses       AS c ON d.department_id = c.department_id
-INNER JOIN modules       AS m ON c.course_id = m.course_id
-INNER JOIN class_groups  AS g ON m.module_id = g.module_id
-INNER JOIN registrations AS r ON g.group_id = r.group_id
+INNER JOIN modules       AS m ON c.course_id     = m.course_id
+INNER JOIN class_groups  AS g ON m.module_id     = g.module_id
+INNER JOIN registrations AS r ON g.group_id      = r.group_id
 GROUP BY d.department_id, d.department_name
 ORDER BY total_students DESC;
 
@@ -87,16 +87,15 @@ SELECT c.course_code, c.title,
        cp.min_grade,
        COUNT(DISTINCT r.student_id) AS eligible_students
 FROM course_prerequisites AS cp
-INNER JOIN courses       AS c   ON cp.course_id = c.course_id
+INNER JOIN courses       AS c   ON cp.course_id              = c.course_id
 INNER JOIN courses       AS pre ON cp.prerequisite_course_id = pre.course_id
-INNER JOIN modules       AS m   ON pre.course_id = m.course_id
-INNER JOIN class_groups  AS g   ON m.module_id = g.module_id
-INNER JOIN registrations AS r   ON g.group_id = r.group_id
-INNER JOIN grades        AS gr  ON r.registration_id = gr.registration_id
+INNER JOIN modules       AS m   ON pre.course_id             = m.course_id
+INNER JOIN class_groups  AS g   ON m.module_id               = g.module_id
+INNER JOIN registrations AS r   ON g.group_id                = r.group_id
+INNER JOIN grades        AS gr  ON r.registration_id         = gr.registration_id
 WHERE gr.grade_value >= cp.min_grade
 GROUP BY c.course_code, c.title, pre.course_code, cp.min_grade
 ORDER BY c.course_code;
-
 
 
 -- =====================================================================
@@ -170,7 +169,7 @@ ORDER BY s.student_id;
 
 
 -- =====================================================================
--- Section 3: CASE / PIVOT
+-- Section 3: CASE / PIVOT (three CASE examples, two of them pivots)
 -- Grade bands follow the Irish honours scale:
 -- 70+ First, 60-69 2:1, 50-59 2:2, 40-49 Pass, below 40 Fail.
 -- =====================================================================
@@ -220,17 +219,19 @@ ORDER BY drop_rate_pct DESC;
 
 
 -- ---------------------------------------------------------------------
--- 3.3  PIVOT with COUNT(*) FILTER (PostgreSQL syntax for the same idea)
+-- 3.3  CASE inside an aggregate (crosstab of grade bands)
 -- Business question: How are grades distributed across the honours bands in each module?
--- FILTER (WHERE ...) is a shorter PostgreSQL alternative to SUM(CASE ...).
+-- Each SUM(CASE ...) counts the grades that fall in one band, turning the
+-- bands (rows) into columns. PostgreSQL also offers COUNT(*) FILTER (WHERE ...)
+-- for the same result.
 -- ---------------------------------------------------------------------
 SELECT m.module_code, m.title,
-       COUNT(*) FILTER (WHERE gr.grade_value >= 70)                AS first_class,
-       COUNT(*) FILTER (WHERE gr.grade_value >= 60 AND gr.grade_value < 70) AS upper_second,
-       COUNT(*) FILTER (WHERE gr.grade_value >= 50 AND gr.grade_value < 60) AS lower_second,
-       COUNT(*) FILTER (WHERE gr.grade_value >= 40 AND gr.grade_value < 50) AS pass,
-       COUNT(*) FILTER (WHERE gr.grade_value < 40)                 AS fail,
-       COUNT(*)                                                    AS total_grades
+       SUM(CASE WHEN gr.grade_value >= 70                          THEN 1 ELSE 0 END) AS first_class,
+       SUM(CASE WHEN gr.grade_value >= 60 AND gr.grade_value < 70  THEN 1 ELSE 0 END) AS upper_second,
+       SUM(CASE WHEN gr.grade_value >= 50 AND gr.grade_value < 60  THEN 1 ELSE 0 END) AS lower_second,
+       SUM(CASE WHEN gr.grade_value >= 40 AND gr.grade_value < 50  THEN 1 ELSE 0 END) AS pass,
+       SUM(CASE WHEN gr.grade_value < 40                           THEN 1 ELSE 0 END) AS fail,
+       COUNT(*)                                                                      AS total_grades
 FROM modules AS m
 INNER JOIN class_groups  AS g  ON m.module_id = g.module_id
 INNER JOIN registrations AS r  ON g.group_id  = r.group_id
