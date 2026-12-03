@@ -90,4 +90,4 @@ Built by **Guilherme Eberhardt dos Santos** for the *Data Management* module of 
 
 I used Claude (Anthropic) as a tutor and coding assistant. I designed the ER model and the data, and I ran, tested and validated every script on my own databases.
 
-**Next project:** integrating seven university databases into a data warehouse with privacy controls (group project, link coming soon).
+**Next project (Part 2):** [University Campus Alliance](https://github.com/gui-eberhardt/university-campus-alliance), seven university databases integrated into a privacy-safe data warehouse (group project).
