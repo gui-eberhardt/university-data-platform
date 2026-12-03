@@ -11,3 +11,14 @@ report/*.pdf
 
 # Tableau extracts (generated copies of the CSVs; the .twbx already contains them)
 *.hyper
+
+# Submission files and local backups
+submission/
+*.zip
+*.backup
+
+# Report screenshots (curated copies live in docs/images)
+report/screenshots/
+
+# Tableau autosave
+~*.twbr
